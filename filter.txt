@@ -230,9 +230,7 @@ expressen.se##.teaser:has(a[href*="/annons"], a[href*="/brandstudio"], a[href*="
 #Twitch.tv
 twitch.tv##.community-highlight-stack__backlog-card
 twitch.tv##.channel-panels
-twitch.tv##[class*="brandedHalo"]
 twitch.tv##[data-a-target="stream-title"]:style(pointer-events: none !important;)
-twitch.tv##body > button
 twitch.tv##.tw-svg > svg [class*="ScBalloonWrapper-sc-"]
 twitch.tv##div[aria-label="Learn more about this ad"]
 twitch.tv##div:has([aria-label="Learn more about this ad"])
@@ -299,15 +297,14 @@ tv4.se,tv4play.se,embed.viaplay.com##+js(xml-prune, Ad, , /fwmrm.net\/ad\/g/)
 /revcontent/bundle.js
 
 #Youtube.com
+youtube.com###guide-links-primary
+youtube.com###guide-links-secondary
+youtube.com##ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:contains(Try Premium)
 youtube.com###country-code
 youtube.com###panels
+youtube.com##.ytd-rich-grid-renderer.style-scope :contains(View full)
 youtube.com###top-row:style(margin-top: 4px !important;)
 youtube.com##.ytd-watch-next-secondary-results-renderer.style-scope > .ytd-item-section-renderer.style-scope:style(margin-right: 80px !important;)
-youtube.com##yt-lockup-view-model.ytLockupViewModelWrapper.lockup.ytd-item-section-renderer:contains(Mix)
-youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:contains(Shorts)
-youtube.com##.tp-yt-paper-tab.style-scope.tab-content:contains(Shorts)
-youtube.com##ytd-rich-item-renderer.ytd-rich-grid-renderer.style-scope:contains(Mix)
-youtube.com##.ytLockupViewModelWrapper.lockup.ytd-item-section-renderer:contains(View full)
 youtube.com##.ytd-companion-slot-renderer.style-scope
 youtube.com##ytd-rich-item-renderer.ytd-rich-grid-renderer.style-scope:has([aria-label*="views"] :not(:has-text(/K|M|Y|B|D/)))
 youtube.com##.ytd-watch-next-secondary-results-renderer.style-scope > .ytd-item-section-renderer.style-scope :has([aria-label*="views"]:not(:has-text(/K|M|Y|B|D/)))
