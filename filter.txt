@@ -4,6 +4,7 @@
 ! License: GPL-3.0 License | https://github.com/Jimpin/Adblock-filters/blob/master/LICENSE
 
 #Aftonbladet.se
+aftonbladet.se##.feed :contains(SHOPPING)
 aftonbladet.se##[class*="_blogsContainer_"]
 aftonbladet.se###feed > track-element:contains(ALLA DIREKTSÄNDNINGAR)
 aftonbladet.se##[class*="_paragraph_"]:contains(Köp Aftonbladet Plus)
@@ -299,7 +300,17 @@ tv4.se,tv4play.se,embed.viaplay.com##+js(xml-prune, Ad, , /fwmrm.net\/ad\/g/)
 #Youtube.com
 youtube.com###guide-links-primary
 youtube.com###guide-links-secondary
+youtube.com##.ytwCommentImageAttachmentViewModelImageContainerLoaded.ytwCommentImageAttachmentViewModelImageContainer
+youtube.com##.ytd-guide-entry-renderer.style-scope:contains(/Gaming|Movies|Members|Playables/)
+youtube.com###dismissible:contains(get started):style(margin-left: -245px !important;)
+youtube.com##span.yt-formatted-string.style-scope:contains(product)
+youtube.com###contents :has([id*="attached-survey"])
+youtube.com##.ytd-guide-entry-renderer.style-scope:contains(/Gaming|Movies|Members|Playables/)
+youtube.com###dismissible:contains(get started):style(margin-left: -245px !important;)
+youtube.com##span.yt-formatted-string.style-scope:contains(product)
+youtube.com###contents :has([id*="attached-survey"])
 youtube.com##ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:contains(Try Premium)
+youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:contains(Shorts)
 youtube.com###country-code
 youtube.com###panels
 youtube.com##.ytd-rich-grid-renderer.style-scope :contains(View full)
